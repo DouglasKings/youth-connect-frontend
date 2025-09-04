@@ -1,0 +1,88 @@
+/**
+ * YouthConnect Uganda - Global Stylesheet
+ * This file contains the Tailwind CSS v4 imports and defines the application's
+ * design system using CSS custom properties for theming (light and dark modes).
+ */
+
+/* 1. Import Tailwind CSS v4 - Single import replaces @tailwind directives */
+@import "tailwindcss";
+
+/* 2. Define CSS Custom Properties (Variables) within the @layer base. */
+@layer base {
+  /* Light Theme (Default) */
+  :root {
+    /* Color Palette based on your design system */
+    /* Note: Values are in HSL format without hsl() wrapper for Tailwind compatibility */
+    --background: 0 0% 100%; /* White background */
+    --foreground: 222.2 84% 4.9%; /* Dark text */
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 45 100% 51%; /* Ugandan yellow for primary actions (#ffb300) */
+    --primary-foreground: 0 0% 0%; /* Black text on primary buttons */
+    --secondary: 0 100% 42%; /* Ugandan red for secondary elements (#d50000) */
+    --secondary-foreground: 0 0% 100%; /* White text on secondary buttons */
+    --muted: 210 40% 96%; /* Light gray for subtle backgrounds */
+    --muted-foreground: 215.4 16.3% 46.9%; /* Gray text for muted content */
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%; /* Red for errors and destructive actions */
+    --destructive-foreground: 0 0% 98%;
+    --border: 214.3 31.8% 91.4%; /* Light gray for borders */
+    --input: 214.3 31.8% 91.4%; /* Input field background */
+    --ring: 45 100% 51%; /* Focus ring color */
+    /* General design tokens */
+    --radius: 0.5rem; /* Default border radius for components */
+  }
+
+  /* Dark Theme */
+  .dark {
+    --background: 222.2 84% 4.9%; /* Dark background */
+    --foreground: 0 0% 98%; /* Light text */
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 45 100% 51%; /* Keep primary color vibrant */
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 73% 70%; /* Softer red for dark mode (#ff6b6b) */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 217.2 32.6% 17.5%; /* Darker gray for muted backgrounds */
+    --muted-foreground: 215 20.2% 65.1%; /* Lighter gray text */
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%; /* Darker red for errors */
+    --destructive-foreground: 0 0% 98%;
+    --border: 217.2 32.6% 17.5%; /* Darker border */
+    --input: 217.2 32.6% 17.5%; /* Darker input background */
+    --ring: 45 100% 51%;
+  }
+}
+
+/* 3. Apply base styles to the body and core elements. */
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* 4. (Optional) Define custom reusable component classes. */
+@layer components {
+  /* Example: A class for a custom gradient text effect */
+  .uganda-gradient-text {
+    background: linear-gradient(to right, hsl(var(--primary)), hsl(var(--secondary)), #000000);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}

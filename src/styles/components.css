@@ -1,0 +1,64 @@
+ /*
+ * =================================================================================
+ * Component Stylesheet for YouthConnect Uganda
+ * =================================================================================
+ * This file contains custom CSS classes for reusable components like buttons,
+ * cards, and forms. These classes are built using Tailwind's @apply directive
+ * to combine multiple utility classes into a single, semantic class name.
+ * =================================================================================
+ */
+
+@layer components {
+  /*
+   * -----------------------------------------------------------------------------
+   * Buttons
+   * -----------------------------------------------------------------------------
+   * Defines the base styles and variants for button components.
+   */
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-2 transition-colors duration-200;
+  }
+
+  /* Primary action button (e.g., Submit, Login) */
+  .btn-primary {
+    @apply btn bg-uganda-red text-white hover:bg-uganda-red-dark focus:ring-uganda-red;
+  }
+
+  /* Secondary action button (e.g., View Details) */
+  .btn-secondary {
+    @apply btn bg-uganda-yellow text-uganda-black hover:bg-opacity-80 focus:ring-uganda-yellow;
+  }
+
+  /* Outline button for less prominent actions */
+  .btn-outline {
+    @apply btn border-uganda-gray text-uganda-gray hover:bg-gray-100 hover:text-uganda-black focus:ring-uganda-gray;
+  }
+
+  /*
+   * -----------------------------------------------------------------------------
+   * Cards
+   * -----------------------------------------------------------------------------
+   * A versatile container for displaying grouped content.
+   */
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden border border-gray-200;
+  }
+
+  /*
+   * -----------------------------------------------------------------------------
+   * Forms
+   * -----------------------------------------------------------------------------
+   * Consistent styling for form inputs, labels, and error messages.
+   */
+  .form-input {
+    @apply block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-uganda-red focus:border-uganda-red sm:text-sm;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+
+  .form-error {
+    @apply mt-1 text-xs text-uganda-red;
+  }
+}

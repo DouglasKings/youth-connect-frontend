@@ -1,0 +1,26 @@
+{
+  "header": { "mentors": "Mentors", "opportunities": "Opportunities", "marketplace": "Marketplace" },
+  "hero": {
+    "title": "Empowering Uganda's Young Entrepreneurs",
+    "subtitle": "Connect with mentors, discover funding, and build your future on Uganda's fastest-growing platform.",
+    "cta_button": "Start Your Journey", "demo_button": "Watch Demo"
+  },
+  "features": { "title": "Everything You Need to Succeed", "subtitle": "Our platform provides the tools, connections, and resources to turn ideas into thriving businesses." },
+  "mentors": {
+    "title": "Learn from Uganda's Leading Professionals", "subtitle": "Get guidance from successful entrepreneurs and professionals who understand the Ugandan market.",
+    "browse_button": "Browse All Mentors", "specializes_in": "Specializes in:", "reviews": "reviews", "experience": "years experience", "view_profile": "View Profile"
+  },
+  "testimonials": { "title": "Success Stories from Uganda", "subtitle": "Hear from young entrepreneurs who have transformed their ideas into thriving businesses with our help." },
+  "cta": {
+    "title": "Ready to Transform Your Future?", "subtitle": "Join thousands of young Ugandans building brighter futures through mentorship, skills, and community support.",
+    "journey_button": "Start Your Journey", "account_button": "Already have an account?"
+  },
+  "footer": {
+    "tagline": "Empowering Uganda's youth through mentorship, skills development, and community support. Building brighter futures together.",
+    "quick_links": "Quick Links", "home": "Home", "find_mentors": "Find Mentors", "about_us": "About Us", "success_stories": "Success Stories", "contact": "Contact",
+    "support": "Support", "help_center": "Help Center", "getting_started": "Getting Started", "privacy_policy": "Privacy Policy", "terms_of_service": "Terms of Service", "community_guidelines": "Community Guidelines",
+    "stay_connected": "Stay Connected", "stay_connected_desc": "Follow us for updates and success stories from our community.",
+    "newsletter_placeholder": "Enter your email", "subscribe_button": "Subscribe",
+    "copyright": "© 2025 Youth Connect Uganda. All rights reserved."
+  }
+}

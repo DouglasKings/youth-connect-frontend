@@ -1,0 +1,20 @@
+/* frontend/src/styles/globals.css */
+
+/*
+ * =================================================================================
+ * Global Stylesheet for LumaLink / YouthConnect Uganda
+ * =================================================================================
+ * This is the main entry point for all CSS in the application.
+ * It contains the three essential Tailwind directives which will be processed
+ * by PostCSS during the build step.
+ * =================================================================================
+ */
+/* frontend/src/styles/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white dark:bg-gray-900 text-black dark:text-white;
+} 

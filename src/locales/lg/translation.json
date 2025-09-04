@@ -1,0 +1,68 @@
+{
+  "header": {
+    "mentors": "Abawagizi",
+    "opportunities": "Emikisa",
+    "marketplace": "Akatale"
+  },
+  "hero": {
+    "title": "Okuwagira Abavubuka ba Uganda Abasuubuzi",
+    "subtitle": "Yogera n'abawagizi, funa obuyambi mu by'ensimbi, era ozimbe obulamu bwo obw'omumaaso ku mukutu gwa Uganda ogukula ennyo.",
+    "cta_button": "Tandika Olugendo Lwo",
+    "demo_button": "Laba Eky'okulabirako"
+  },
+  "features": {
+    "title": "Buli Kimu Ky'owetaaga Okwangula",
+    "subtitle": "Omukutu gwaffe guwa ebikozesebwa, enkolagana, n'obuyambi okufuula ebirowoozo byo bizinensi ezikola obulungi.",
+    "card1_title": "Obuwagizi obw'Ekikugu",
+    "card1_desc": "Yogera n'abasuubuzi abawanguzi n'abakugu mu mirimu gyo gy'okola.",
+    "card2_title": "Okunoonya Emikisa",
+    "card2_desc": "Funa emikisa gy'obuyambi mu by'ensimbi, ssente ez'obwereere, n'empaka.",
+    "card3_title": "Eby'Okuyiga",
+    "card3_desc": "Tterekero erijjudde eby'okusoma n'emisomo egy'okwongera okukulaakulanya obukugu bwo.",
+    "card4_title": "Omukago gw'Abantu",
+    "card4_desc": "Kwatagana n'abavubuka abasuubuziabalala mu Uganda yonna.",
+    "card5_title": "Ebikujjuko n'Emisomo",
+    "card5_desc": "Yitabanga mu bikujjuko by'okukwatagana, empaka z'okwanjula ebirowoozo, n'emisomo.",
+    "card6_title": "Okulandirira Enkulaakulana",
+    "card6_desc": "Kebera enkulaakulana yo ku ndabirwamu yo ey'omunda n'okulandirira obuwanguzi."
+  },
+  "mentors": {
+    "title": "Yiga Okuva mu Bakugu ba Uganda Abasinga",
+    "subtitle": "Funa obulagirizi okuva mu basuubuzi abawanguzi abamanyi akatale ka Uganda.",
+    "browse_button": "Laba Abawagizi Bonna",
+    "specializes_in": "Akugizidwa mu:",
+    "reviews": "okwekenneenya",
+    "experience": "obumanyirivu bwa myaka",
+    "view_profile": "Laba Ebimukwatako"
+  },
+  "testimonials": {
+    "title": "Ennyonyi z'Obuwanguzi Okuva mu Uganda",
+    "subtitle": "Wuliriza okuva mu bavubuka abasuubuzi abakyusizza ebirowoozo byabwe okufuuka bizinensi ennene."
+  },
+  "cta": {
+    "title": "Wetegefu Okukyusa Obulamu Bwo?",
+    "subtitle": "Yegatte ku nkumi n'enkumi z'abavubuka abazimba Uganda ey'omu maaso.",
+    "journey_button": "Tandika Olugendo Lwo",
+    "account_button": "Olina dda akawunti?"
+  },
+  "footer": {
+    "tagline": "Okuwa amanyi abavubuka ba Uganda nga tuyita mu kubawa abawagizi, okubakulakulanya mu by'emikono, n'obuyambi bw'ekitundu. Tuzimba obulamu obweyagaza obw'omu maaso ffena.",
+    "quick_links": "Enkolagana Enyangu",
+    "home": "Awaka",
+    "find_mentors": "Noonya Abawagizi",
+    "about_us": "Ebitukwatako",
+    "success_stories": "Ennyonyi z'Obuwanguzi",
+    "contact": "Kwatagana Naffe",
+    "support": "Obuyambi",
+    "help_center": "Ekifo ky'Obuyambi",
+    "getting_started": "Okutandika",
+    "privacy_policy": "Enkola y'Obwama",
+    "terms_of_service": "Obukwakkulizo bw'Okuweereza",
+    "community_guidelines": "Amateeka g'Ekitundu",
+    "stay_connected": "Sembera Naffe",
+    "stay_connected_desc": "Tugoberere okufuna ebipya n'ennyonyi z'obuwanguzi okuva mu kitundu kyaffe.",
+    "newsletter_placeholder": "Wandiika email yo",
+    "subscribe_button": "Weewandiise",
+    "copyright": "© 2025 Youth Connect Uganda. Obwananyini bwonna bwa kifo kino."
+  }
+}

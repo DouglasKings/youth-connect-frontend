@@ -1,0 +1,52 @@
+{
+  "header": { "mentors": "Jopuony", "opportunities": "Kare", "marketplace": "Chiro" },
+  "hero": {
+    "title": "Tego Bende Yawuoti ma Uganda ma Jobiashara",
+    "subtitle": "Bed i wat ki jopuony, nong' dwaro mar pesa, kede gedo kwoni pi anyim.",
+    "cta_button": "Chak Wothi",
+    "demo_button": "Nen Cal"
+  },
+  "features": {
+    "title": "Gik Moko Ducu ma Imiti Miyo Itimo Maber",
+    "subtitle": "Platform wa miyo kor, wat, kede kony me loko tam i biashara ma medde ameda."
+  },
+  "mentors": {
+    "title": "Pwony ki i Jing' ma Uganda ma Genge",
+    "subtitle": "Nong' kony ki i jobiashara ma guwinjo chiro me Uganda.",
+    "browse_button": "Nen Jopuony Ducu",
+    "specializes_in": "Ngecci tye i:",
+    "reviews": "nono",
+    "experience": "mwaka me tic",
+    "view_profile": "Nen Poti Peri"
+  },
+  "testimonials": {
+    "title": "Sigana me Lonyo ki i Uganda",
+    "subtitle": "Winji ki i jobiashara ma giloko tam gi i biashara ma dit."
+  },
+  "cta": {
+    "title": "Iyikke me Loko Kwo Peri?",
+    "subtitle": "Donji i kin alip alip me yawuoti ma gonyo Uganda anyim.",
+    "journey_button": "Chak Wothi",
+    "account_button": "In tye ki akaunt?"
+  },
+  "footer": {
+    "tagline": "Tego bende yawuoti ma Uganda ki kony, pwony, kede wat. Gedo anyim maber i kinwa.",
+    "quick_links": "Wat ma Gupore",
+    "home": "Paco",
+    "find_mentors": "Nong' Jopuony",
+    "about_us": "Lok i Komwa",
+    "success_stories": "Sigana me Lonyo",
+    "contact": "Wat",
+    "support": "Kony",
+    "help_center": "Ka Kony",
+    "getting_started": "Chak Sasa",
+    "privacy_policy": "Ngo ma Mung",
+    "terms_of_service": "Kit Tic",
+    "community_guidelines": "Cik me Riwora",
+    "stay_connected": "Bed i Wat",
+    "stay_connected_desc": "Lubwa pi lok manyen kede sigana me lonyo.",
+    "newsletter_placeholder": "Ket imel peri",
+    "subscribe_button": "Donji",
+    "copyright": "© 2025 Youth Connect Uganda. Adwogi ducu tye."
+  }
+}

@@ -1,0 +1,44 @@
+ /*
+ * =================================================================================
+ * Utility Stylesheet for YouthConnect Uganda
+ * =================================================================================
+ * This file contains custom, single-purpose utility classes that can be
+ * applied to any element for common styling needs.
+ * =================================================================================
+ */
+
+@layer utilities {
+  /*
+   * -----------------------------------------------------------------------------
+   * Layout & Spacing
+   * -----------------------------------------------------------------------------
+   */
+  .center-flex {
+    @apply flex items-center justify-center;
+  }
+
+  /*
+   * -----------------------------------------------------------------------------
+   * Text & Typography
+   * -----------------------------------------------------------------------------
+   */
+  /* A gradient text effect using the Ugandan theme colors */
+  .text-gradient-uganda {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-uganda-yellow via-uganda-red to-uganda-black;
+  }
+
+  /*
+   * -----------------------------------------------------------------------------
+   * Effects & Transitions
+   * -----------------------------------------------------------------------------
+   */
+  /* A subtle transition for all properties, perfect for hover effects */
+  .transition-all-fast {
+    @apply transition-all duration-200 ease-in-out;
+  }
+
+  /* A hover effect to slightly lift an element */
+  .hover-lift {
+    @apply transition-all-fast hover:-translate-y-1 hover:shadow-lg;
+  }
+}

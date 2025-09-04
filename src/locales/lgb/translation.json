@@ -1,0 +1,52 @@
+{
+  "header": { "mentors": "A'dipi'bo", "opportunities": "O'doruza", "marketplace": "Marikiti" },
+  "hero": {
+    "title": "Uganda O'bua Mva be Afa'de E'yo O'disu",
+    "subtitle": "Ene a'dipi'bo, o'doruza alaruza, ma e'yo esu'de.",
+    "cta_button": "O'di Opi",
+    "demo_button": "Le Atasia"
+  },
+  "features": {
+    "title": "E'yo Mungu Mungu ma O'di 'Ba Afa",
+    "subtitle": "Platform e'yo dria, o'doruza, be afa'de e'yo o'disu."
+  },
+  "mentors": {
+    "title": "Esu'de Uganda A'dipi'bo ma O'bi",
+    "subtitle": "Ene a'dipi'bo ma o'bi ma a'di marikiti Uganda.",
+    "browse_button": "Le A'dipi'bo Mungu",
+    "specializes_in": "A'di'bo'i:",
+    "reviews": "ecetiru",
+    "experience": "ndri ma afa'de",
+    "view_profile": "Le Profilo"
+  },
+  "testimonials": {
+    "title": "Afa'de Dri Uganda",
+    "subtitle": "Ene o'bua mva ma afa'de o'disu be afa'de dria."
+  },
+  "cta": {
+    "title": "Afa 'Ba Opi Ma O'di?",
+    "subtitle": "Ene o'bua alip alip ma Uganda o'disu.",
+    "journey_button": "O'di Opi",
+    "account_button": "Akawunti 'Ba'i?"
+  },
+  "footer": {
+    "tagline": "Uganda o'bua mva be afa'de e'yo o'disu, a'dipi, be o'doruza.",
+    "quick_links": "E'yo Alio",
+    "home": "Opi",
+    "find_mentors": "Le A'dipi'bo",
+    "about_us": "Dri 'Bo",
+    "success_stories": "Afa'de Dri",
+    "contact": "Ene",
+    "support": "Afa'de",
+    "help_center": "Afa'de O'di",
+    "getting_started": "O'di Opi",
+    "privacy_policy": "Afa'de ma Mungu",
+    "terms_of_service": "E'yo ma Afa",
+    "community_guidelines": "E'yo ma O'bi",
+    "stay_connected": "Ene Mungu",
+    "stay_connected_desc": "Ene dri be afa'de ma o'bi.",
+    "newsletter_placeholder": "O'di imeli",
+    "subscribe_button": "O'di",
+    "copyright": "© 2025 Youth Connect Uganda. Afa mungu o'bi."
+  }
+}

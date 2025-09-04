@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    // Specifies the JavaScript language version.
+    "target": "ESNext",
+    // Specifies what module code is generated.
+    "module": "ESNext",
+    // Allows JSX syntax in .js files.
+    "jsx": "react-jsx",
+    // Sets the base directory for module resolution.
+    "baseUrl": ".",
+    // Defines the path alias. Maps '@/*' to 'src/*'.
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  // Tells the language server to include all files in the 'src' directory.
+  "include": ["src"]
+}
